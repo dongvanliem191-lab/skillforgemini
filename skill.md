@@ -1,2 +1,3 @@
-tạo một video lịch sử 60 fps dài tầm 3 phút
-phong cách :hào hùng,bi tráng
+---
+tạo video lịch sử dài tầm 5 phút về các trận đánh
+---
